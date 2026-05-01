@@ -2,12 +2,12 @@
 
 namespace App\Controllers;
 
+use App\Framework\View;
+
 class HomeController
 {
-    public function home($vars = [])
+    public function home(): void
     {
-        // normally we don't want to echo from a controller method directly
-        // but rather load a view template
-        echo "Welcome home!";
+        View::render('home/index', ['title' => 'Home']);
     }
 }

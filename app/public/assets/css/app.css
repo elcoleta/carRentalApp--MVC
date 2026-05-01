@@ -1,0 +1,21 @@
+body { background: #f6f7fb; }
+.app-shell { min-height: 100vh; }
+
+.card { border-radius: 16px; transition: transform .15s ease, box-shadow .15s ease; }
+.shadow-soft { box-shadow: 0 10px 30px rgba(16, 24, 40, 0.08); }
+
+.btn, .form-control { border-radius: 12px; transition: box-shadow .15s ease, transform .15s ease; }
+.nav-pill { border-radius: 999px; }
+
+.brand-dot { width:10px; height:10px; border-radius:999px; display:inline-block; margin-right:8px; background:#0d6efd; }
+.page-title { letter-spacing: -0.02em; }
+
+.card:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(16, 24, 40, 0.12); }
+.btn:hover { transform: translateY(-1px); }
+
+.navbar .nav-link { color: #0b1220; }
+.navbar .nav-link:hover { color: #0d6efd; }
+.btn:focus-visible, .form-control:focus-visible, .form-select:focus-visible {
+    outline: 3px solid rgba(13, 110, 253, .35);
+    outline-offset: 2px;
+  }
